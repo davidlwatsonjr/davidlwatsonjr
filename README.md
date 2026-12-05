@@ -1,19 +1,19 @@
-### Hi there 👋
+# David Watson
 
-Check out my resume at [resume.davidlwatsonjr.com](https://resume.davidlwatsonjr.com/)
+**Engineering Manager · Full-stack software engineer**
 
-Have a look at [my LinkedIn profile.](https://www.linkedin.com/in/davidlwatsonjr/)
-<!--
-**davidlwatsonjr/davidlwatsonjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I lead software engineering teams and build web apps. My work spans application architecture, developer workflows, and the CI/CD that gets changes into production.
 
-Here are some ideas to get you started:
+[Portfolio](https://davidlwatsonjr.com/) · [Résumé](https://resume.davidlwatsonjr.com/) · [LinkedIn](https://www.linkedin.com/in/davidlwatsonjr/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- **[Arcade](https://arcade.davidlwatsonjr.com/)** — Play classic card and board games like Spades, Hearts, and Chess in your browser. [Source code](https://github.com/davidlwatsonjr/arcade)
+- **[SpeakEasy](https://speakeasy.davidlwatsonjr.com/)** — Practice ASL fingerspelling, visual Braille, and Morse code with flashcards and timed tests. [Source code](https://github.com/davidlwatsonjr/speakeasy)
+- **[NextHarbor](https://nextharbor.davidlwatsonjr.com/)** — A Getting Things Done workspace for capturing commitments, organizing next actions, and working through a weekly review. [Source code](https://github.com/davidlwatsonjr/nextharbor)
+
+## What I work with
+
+- **Applications and APIs** · TypeScript, React, Node.js, Python
+- **Data and search** · SQL Server, DynamoDB, OpenSearch
+- **Cloud and delivery** · AWS, Google Cloud, GitHub Actions

@@ -1,6 +1,6 @@
 # David Watson
 
-**Engineering Manager · Full-stack software engineer**
+**Senior Engineering Manager · Full-stack software engineer**
 
 I lead software engineering teams and build web apps. My work spans application architecture, developer workflows, and the CI/CD that gets changes into production.
 
